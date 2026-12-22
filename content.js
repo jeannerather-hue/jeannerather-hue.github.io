@@ -60,7 +60,7 @@ window.PORTFOLIO = {
     { title: "Forecasting and predictive models", text: "Build forecasting, predictive risk, and statistical models in Python and SQL with tested, reusable, version-controlled code that give leaders earlier, decision-ready signals." },
     { title: "Clinical workforce planning", text: "Planned clinical workforce, staffing, onboarding, and readiness across 25 dialysis facilities, managed nurse and physician licensing and credentialing, and led labor-demand forecasting programs at Amazon." },
     { title: "Data governance and catalogs", text: "Implemented and administered Collibra, Alation, and Atlan; led data governance councils that set standards, ownership, definitions, and access controls across business, data, and technology teams." },
-    { title: "Project management frameworks", text: "PMBOK-aligned planning and control, Agile and Scrum, Waterfall, and hybrid delivery: schedules, work breakdown structures, critical path, risk registers, resource allocation, and performance tracking." },
+    { title: "Project management frameworks", text: "PMBOK-aligned planning and control, Agile, Scrum, Kanban, Waterfall, and hybrid delivery across the SDLC: schedules, work breakdown structures, critical path, risk registers, resource allocation, and performance tracking." },
     { title: "Program practice leadership", text: "Lead and coach teams of program managers and people managers; build program practices with standards, review forums, decision rhythms, templates, and shared tools that help teams make good choices on time." },
     { title: "Work management platforms", text: "Hands-on Adobe Workfront administration: workflow configuration, reporting, and taxonomy; translating offline processes into scalable digital workflows; driving adoption, onboarding, and training; and setting data quality and governance standards." },
     { title: "Physician and clinical partnership", text: "Former nurse who partners with physicians, nurses, and medical group leaders to design, pilot, and spread clinical workflow changes, grounded in data and shared results." },
@@ -133,7 +133,7 @@ window.PORTFOLIO = {
       caseId: "budget-prpo-system",
       title: "A governed business system for a multi-vendor portfolio",
       role: "Program Manager – Business Systems, Portfolio Governance & Technology Partnership",
-      meta: "Seattle, WA (Remote) · Aug 2024–Present · Contract",
+      meta: "Seattle, WA (Remote) · Aug 2024–Oct 2026 · Contract",
       situation: "I saw an opportunity to make ownership, approvals, and documentation clearer across a complex vendor portfolio, where budgets, purchase requisitions, purchase orders, reallocations, and change orders cross finance, procurement, legal, engineering, and vendor partners.",
       groups: [
         { title: "Business system and roadmap", items: [
@@ -190,7 +190,7 @@ window.PORTFOLIO = {
         "Monitored forecast accuracy against actuals and refined assumptions each cycle, with scenario projections leaders used to plan resources.",
       ],
       methods: ["Workflow redesign", "Planning dashboards", "KPIs", "Data checks", "Testing and release readiness", "Adoption"],
-      result: { type: "measured", text: "The planning cycle became approximately 40% shorter. Teams gained more consistent, timely visibility into forecasts and resource needs." },
+      result: { type: "measured", text: "Over a three-month implementation, the planning cycle went from about 30 days to 18, approximately 40% shorter. Teams gained more consistent, timely visibility into forecasts and resource needs." },
       lesson: "Better planning results came from changing the workflow, the data definitions, and the decision dashboards together.",
     },
     {
@@ -329,9 +329,9 @@ window.PORTFOLIO = {
   tools: [
     { group: "Program delivery", use: "To organize plans, backlogs, schedules, and status.", items: ["Jira", "Confluence", "Rally", "Aha!", "Azure DevOps", "Smartsheet", "Adobe Workfront", "Microsoft Project", "Microsoft Planner", "Asana", "monday.com", "Wrike", "ClickUp", "Trello"], cases: ["payer-implementation"] },
     { group: "Collaboration & workflow", use: "To communicate, document work, map processes, and track requests and approvals. I built the budget and PR/PO tracking system in Airtable.", items: ["SharePoint", "Microsoft Teams", "Google Workspace", "Slack", "Zoom", "Notion", "Airtable", "Miro", "Mural", "Visio / Lucidchart (sequence, context & data flow diagrams)", "ServiceNow", "Remedy", "DocuSign", "Salesforce"], cases: ["budget-prpo-system", "payer-implementation"] },
-    { group: "Enterprise systems", use: "ERP, HR, and workforce systems I've worked in and with across operations programs.", items: ["SAP", "Workday HCM", "Workday Financials", "Workday Adaptive Planning", "Workday EIB / Studio / Core Connectors", "Oracle", "PeopleSoft", "Infor Lawson", "Kronos / UKG"], cases: [] },
+    { group: "Enterprise systems", use: "ERP, HR, and workforce systems I've worked in and with across operations programs.", items: ["SAP", "SAP ECC", "SAP S/4HANA", "Workday HCM", "Workday Financials", "Workday Adaptive Planning", "Workday EIB / Studio / Core Connectors", "Oracle", "PeopleSoft", "Infor Lawson", "Kronos / UKG"], cases: [] },
     { group: "Healthcare systems", use: "Clinical, workforce, supply, quality, and planning systems from my healthcare operations work.", items: ["Epic", "Epic Clarity / Caboodle", "Cerner (Oracle Health)", "Meditech", "athenahealth", "eClinicalWorks", "Anaplan", "Press Ganey", "HealthStream", "Omnicell", "Pyxis", "Vizient", "Midas"], cases: ["emergency-supply", "compliance-patient-experience"] },
-    { group: "Data & analytics", use: "Hands-on, for analysis, reporting, validation, and reconciliation.", items: ["Excel", "SQL", "Oracle SQL", "DB2", "Python", "R", "scikit-learn", "Tableau", "Salesforce CRM Analytics", "Power BI", "Snowflake", "dbt", "Databricks", "Looker", "Hex", "Tableau Prep", "Alteryx"], cases: [] },
+    { group: "Data & analytics", use: "Hands-on, for analysis, reporting, validation, and reconciliation.", items: ["Excel", "SQL", "Oracle SQL", "DB2", "Python", "R", "scikit-learn", "Tableau", "Salesforce CRM Analytics", "Power BI", "Snowflake", "dbt", "Databricks", "Looker", "Hex", "Tableau Prep", "Alteryx", "ETL / ELT"], cases: [] },
     { group: "Data platforms & MDM", use: "Platforms in an enterprise data program I coordinated.", items: ["Microsoft Fabric", "Profisee MDM", "Coalesce"], cases: ["data-platform-mdm"] },
     { group: "Cloud & app delivery", use: "Cloud services, code hosting, and the tools I use to build, test, and distribute my iPhone apps.", items: ["AWS", "GitHub", "GitHub Actions", "Apple Developer Program", "App Store Connect", "TestFlight"], cases: [] },
     { group: "Enterprise Integration & Development", use: "Hands-on tools for building, testing, and documenting enterprise integrations across SOA systems.", items: ["Java / J2EE", "Spring", "REST Web Services", "SOAP Web Services", "SOA Enterprise Systems", "SOAP UI", "XML Spy", "Eclipse", "ClearCase"], cases: [] },
@@ -347,8 +347,12 @@ window.PORTFOLIO = {
     ] },
     { title: "Data and technology programs I led", items: [
       { text: "Enterprise data platform and MDM program: execution and governance", note: "My assigned program deliverables completed.", link: "#case-data-platform-mdm", linkLabel: "Case study" },
-      { text: "Workforce planning and forecasting: workflow, dashboards, KPIs, and data checks", note: "Planning cycle approximately 40% shorter.", link: "#case-planning-forecasting", linkLabel: "Case study" },
+      { text: "Workforce planning and forecasting: workflow, dashboards, KPIs, and data checks", note: "Planning cycle cut from about 30 days to 18, approximately 40% shorter.", link: "#case-planning-forecasting", linkLabel: "Case study" },
       "Support for AI governance, covering model and AI-system oversight and the data used for AI",
+    ] },
+    { title: "Tools I built", items: [
+      { text: "Centralized intake and workflow app at Apple: technology requests, approval workflows, prioritization, ownership, lifecycle tracking, and portfolio reporting", note: "Built in about one week, then tested and rolled out in a second week." },
+      { text: "TPM Delivery Hub: portfolio, project lifecycle, roadmaps, milestones, financial governance, RAID, decisions, and executive reporting", note: "Working prototype I built in three days. Uses example data only.", link: "tpm-delivery-hub/", linkLabel: "Open the prototype" },
     ] },
     { title: "AI tools I use", items: [
       "Google Gemini and Microsoft Copilot for research, drafting, planning, learning, and prototyping",
@@ -481,7 +485,7 @@ window.PORTFOLIO = {
     caseStudy: {
       org: "Apple · Contract",
       title: "Budget and financial operations",
-      summary: "I led the program and financial operations work for a portfolio of program budgets, and built the centralized system that tracked it.",
+      summary: "I led the program and financial operations work for a $4.67M approved budget, and built the centralized system that tracked it. Leadership used it in weekly business reviews.",
       challenge: "Budget tracking, budget reallocations, purchase requisitions and purchase orders (PR/POs), and change orders all had to be tracked, approved and kept in step with one another. Each one changes what has been spent, what is committed, and what is still available.",
       role: "I led the program and financial operations work. I managed budget tracking, reallocation approvals, PR/POs, and change orders, and I built the centralized tracking system in Airtable.",
       roleNote: "This case covers the tracking system I built and the operations I managed. It does not cover configuring enterprise financial or procurement systems.",
@@ -511,7 +515,7 @@ window.PORTFOLIO = {
   },
 
   experience: [
-    { org: "Apple", title: "Program Manager – Business Systems, Portfolio Governance & Technology Partnership (Contract)", dates: "Aug 2024 – Present" },
+    { org: "Apple", title: "Program Manager – Business Systems, Portfolio Governance & Technology Partnership (Contract)", dates: "Aug 2024 – Oct 2026" },
     { org: "TRAC Associates", title: "Senior Program Manager – Program Transformation & Operating Model (Contract)", dates: "Aug 2024 – Oct 2025" },
     { org: "Classic Impressions", title: "Operations & Program Manager – Business Systems & Process Transformation", dates: "Jan 2023 – Aug 2024" },
     { org: "Amazon", title: "Senior Program Manager – Planning Systems, Delivery Promise & Seller Programs", dates: "Oct 2020 – Jan 2023" },

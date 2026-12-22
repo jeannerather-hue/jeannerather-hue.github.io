@@ -692,3 +692,9 @@ section.block { padding-block: clamp(64px, 9vw, 112px); border-top: 1px solid va
 .biz-role { font-size: 0.86rem; color: var(--muted); margin-top: -8px; }
 .exp-tags { margin-top: 8px; }
 .badge { max-width: 100%; white-space: normal; }
+/* Four tiers: two by two */
+@media (min-width: 861px) {
+  .tiers:has(> .tier:nth-child(4)) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tiers:has(> .tier:nth-child(4)) > .tier:nth-child(odd) { padding-left: 0; border-left: 0; }
+  .tiers:has(> .tier:nth-child(4)) > .tier:nth-child(n+3) { border-top: 1px solid var(--line); padding-top: 22px; }
+}
