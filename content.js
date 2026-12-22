@@ -352,7 +352,7 @@ window.PORTFOLIO = {
     ] },
     { title: "Tools I built", items: [
       { text: "Centralized intake and workflow app at Apple: technology requests, approval workflows, prioritization, ownership, lifecycle tracking, and portfolio reporting", note: "Built in about one week, then tested and rolled out in a second week." },
-      { text: "TPM Delivery Hub: portfolio, project lifecycle, roadmaps, milestones, financial governance, RAID, decisions, and executive reporting", note: "Working prototype I built in three days. Uses example data only.", link: "tpm-delivery-hub/", linkLabel: "Open the prototype" },
+      { text: "TPM Delivery Hub: an executive dashboard that gives leaders a portfolio overview, plus project lifecycle, roadmaps, milestones, financial governance, RAID, decisions, and executive status reports", note: "Working prototype I built in three days. Uses example data only.", link: "tpm-delivery-hub/", linkLabel: "Open the prototype" },
     ] },
     { title: "AI tools I use", items: [
       "Google Gemini and Microsoft Copilot for research, drafting, planning, learning, and prototyping",
